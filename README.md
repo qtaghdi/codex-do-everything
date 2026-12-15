@@ -23,7 +23,9 @@ test ! -e "$skill_link" && test ! -L "$skill_link" &&
 - `$codex-do-everything 이슈 기준으로 남은 작업을 끝내고 PR의 현재 체크와 리뷰를 확인해. 조건이 충족되면 머지하고 운영까지 검증해줘.`
 - `$codex-do-everything 이 기술 글의 근거를 확인하고 독자가 직접 재현할 예제까지 만들어줘.`
 - `$codex-do-everything 이 XLSX에서 합계 수식을 수정한 뒤 다시 열어 기존 서식과 수식이 유지되는지 봐줘.`
+- `$codex-do-everything 외부 AI에서 내 서비스의 목록을 읽을 수 있게 연동하고 권한 거절까지 검증해줘.`
+- `$codex-do-everything 다른 공개 스킬을 찾아보고 우리 스킬에서 빠진 검증 절차를 보강해줘.`
 
 제품별 세부 규칙은 작업 대상 저장소의 `AGENTS.md`와 전용 스킬을 따릅니다. 실제 작업에 쓰는 계정, 권한, 커넥터는 각 환경에서 확인합니다.
 
-[스킬 진입점](.agents/skills/codex-do-everything/SKILL.md) · [출처와 반영 내용](SOURCES.md)
+[스킬 진입점](.agents/skills/codex-do-everything/SKILL.md) · [출처와 반영 내용](SOURCES.md) · [검증 사례](evals/scenarios.md)

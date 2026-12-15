@@ -10,6 +10,11 @@
 | [Foloom](https://github.com/qtaghdi/foloom/tree/977728de7c7feaccf16f56c80035d3e5c9857fff/.agents/skills) | 문서 편집 대상과 리비전, OOXML 보존 및 다시 열기 검증을 반영했다. |
 | [Playlist Organizer](https://github.com/qtaghdi/playlist-organizer-skill/tree/344c365ab5647a0580c3189159ecee1bd6b6446e/skills/playlist-organizer) | 청취 데이터 범위, 곡 교체, 재생 순서, 변경 후 확인 방식을 반영했다. |
 | 로컬 `html-plan-viewer`, `frontend-app-builder`, `document-workspace`, `document-xlsx`, Vercel React·UI 지침 | 브라우저용 계획, 디자인 비교와 렌더링 검증, 문서 편집 배치, 컴포넌트 합성과 상태 소유권 판단에 반영했다. |
+| [OpenAI Skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated) | `playwright`·`playwright-interactive`의 실제 조작과 렌더 검증, `gh-fix-ci`의 실행 로그 추적, `chatgpt-apps`의 도구와 클라이언트 검증, `pdf`의 페이지 렌더 확인을 반영했다. |
+| [Anthropic Skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills) | `webapp-testing`의 렌더 상태 확인과 선택자, `mcp-builder`의 도구 스키마·페이지네이션·권한 검증을 반영했다. |
+| [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills) | `react-best-practices`의 요청 의존성·번들·렌더 측정과 `web-design-guidelines`의 현재 가이드 대조 방식을 참고했다. |
+| [Superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills) | `systematic-debugging`의 경계별 관찰과 단일 가설 검증, `verification-before-completion`의 결과와 근거 연결을 반영했다. |
+| [OpenAI Plugins 평가 스킬](https://github.com/openai/plugins/blob/b81fd9eb0c96f5cfa06cab4479560bdec4c52592/plugins/plugin-eval/skills/evaluate-skill/SKILL.md) · [OpenAI 스킬 평가 가이드](https://developers.openai.com/blog/eval-skills) · [Oddmash 개선 절차](https://github.com/Oddmash/oddmash-ai/blob/482d3bdcc23623b247fdb5960e5a3a2efdc0dc07/catalog/docs/skill-improvement-proposals.md) | 실제 사례에서 문제를 찾고 변경 전후에 같은 작업을 검증하는 절차를 반영했다. |
 
 프로젝트별 규칙과 원본 스킬은 각 원본에서 유지한다. 새 버전에서 가져올 내용은 현재 사용 방식과 검증 결과를 대조한 뒤 해당 참조에 반영한다.
 

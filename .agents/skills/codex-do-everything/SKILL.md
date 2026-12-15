@@ -1,6 +1,6 @@
 ---
 name: codex-do-everything
-description: 사용자가 $codex-do-everything을 호출하거나, 개인 개발 프로젝트에서 설계·구현·검증·리뷰·배포 중 여러 단계를 끝까지 이어서 맡길 때 사용한다. UI·모션, 기술 글, 문서 편집, 서비스 운영, 공간 에디터, 플레이리스트의 관련 작업 지침을 선택해 실행한다.
+description: 사용자가 $codex-do-everything을 호출하거나, 개인 개발 프로젝트에서 설계·구현·검증·리뷰·배포 중 여러 단계를 이어서 맡길 때 사용한다. 제품과 저장소의 규칙을 확인하고 요청에 필요한 작업 가이드만 읽는다.
 ---
 
 # Codex Do Everything
@@ -18,9 +18,12 @@ description: 사용자가 $codex-do-everything을 호출하거나, 개인 개발
 | 기능 구현, 디버깅, 구조 변경, 계약과 데이터 호환 | [구현과 검증](references/engineering.md) |
 | 웹·앱 화면, 디자인 시스템, 접근성, 다국어 | [프론트엔드와 UX](references/frontend.md) |
 | 패널 전환, 로딩·피드백, 데모 모션 | [모션과 인터랙션](references/motion.md) |
+| 브라우저 재현, E2E, 뷰포트 또는 배포 화면 검수 | [브라우저 검증](references/browser-qa.md) |
 | 이슈·PR, 리뷰 반영, 버전·패키지 출시, 배포 | [GitHub와 릴리스](references/release.md) |
+| 외부 AI, MCP 도구, 서비스 간 API 연동 | [외부 AI와 서비스 연동](references/integrations.md) |
 | 기술 글, 개발자 문서, 포트폴리오, 교육용 예제 | [기술 글과 문서화](references/writing.md) |
-| DOCX·XLSX·PPTX 편집, 저장과 호환성 | [오피스 문서](references/documents.md) |
+| DOCX·XLSX·PPTX 편집과 호환성, PDF 내보내기 | [오피스 문서](references/documents.md) |
 | 서비스 운영, 이관, 인증, 검색 유입, 비용 | [서비스 운영](references/operations.md) |
 | 맵·공간 에디터, 2D·3D 렌더링과 검증 | [공간 에디터](references/spatial-editors.md) |
 | 플레이리스트 분석, 순서 조정, 곡 교체 | [플레이리스트](references/playlists.md) |
+| 스킬 조사, 보강, 호환성 확인 | [스킬 유지보수](references/skill-maintenance.md) |
