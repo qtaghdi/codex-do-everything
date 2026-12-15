@@ -15,6 +15,9 @@
 | [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills) | `react-best-practices`의 요청 의존성·번들·렌더 측정과 `web-design-guidelines`의 현재 가이드 대조 방식을 참고했다. |
 | [Superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills) | `systematic-debugging`의 경계별 관찰과 단일 가설 검증, `verification-before-completion`의 결과와 근거 연결을 반영했다. |
 | [OpenAI Plugins 평가 스킬](https://github.com/openai/plugins/blob/b81fd9eb0c96f5cfa06cab4479560bdec4c52592/plugins/plugin-eval/skills/evaluate-skill/SKILL.md) · [OpenAI 스킬 평가 가이드](https://developers.openai.com/blog/eval-skills) · [Oddmash 개선 절차](https://github.com/Oddmash/oddmash-ai/blob/482d3bdcc23623b247fdb5960e5a3a2efdc0dc07/catalog/docs/skill-improvement-proposals.md) | 실제 사례에서 문제를 찾고 변경 전후에 같은 작업을 검증하는 절차를 반영했다. |
+| [Oddmash 제품 카탈로그](https://github.com/Oddmash/oddmash-ai/tree/482d3bdcc23623b247fdb5960e5a3a2efdc0dc07/catalog/skills) | `product-planning`, `brand-design`, `technical-architecture`, `product-marketing`, `product-growth`, `monetization`, `discoverability`, `service-operations`의 판단을 서비스 출시 흐름과 브리프에 연결했다. |
+| [Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) · [Search Console URL 검사](https://support.google.com/webmasters/answer/9012289) · [Web Vitals](https://web.dev/articles/vitals) | 공개 URL의 크롤링·색인·노출 단계를 구분하고 공개 배포에서 SEO와 성능을 확인하는 기준으로 사용했다. |
+| [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/) · [W3C WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) | 서비스 요구에서 아키텍처를 선택하는 방식과 접근성 검증 기준을 참조했다. |
 
 프로젝트별 규칙과 원본 스킬은 각 원본에서 유지한다. 새 버전에서 가져올 내용은 현재 사용 방식과 검증 결과를 대조한 뒤 해당 참조에 반영한다.
 
