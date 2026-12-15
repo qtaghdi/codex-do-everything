@@ -1,6 +1,6 @@
 ---
 name: codex-do-everything
-description: 서비스 아이디어를 기획·시장 조사·브랜드와 UX·아키텍처·구현·QA·배포·SEO·출시 마케팅·운영까지 이어서 실행한다. 새 서비스 전체 개발, 출시 준비, 기존 프로젝트 이어서 개발하기 또는 $codex-do-everything 호출에 사용한다.
+description: 웹 서비스와 개발자 제품의 기획·시장 조사·UX·아키텍처·구현·QA·배포·기술 SEO·출시 마케팅·운영 업무에 사용한다. 새 서비스의 전 과정, 기존 서비스의 다음 단계, 또는 요청받은 업무 범위만 실행한다.
 ---
 
 # Codex Do Everything
@@ -34,8 +34,4 @@ description: 서비스 아이디어를 기획·시장 조사·브랜드와 UX·�
 | 브라우저 재현, E2E, 뷰포트 또는 배포 화면 검수 | [브라우저 검증](references/browser-qa.md) |
 | 이슈·PR, 리뷰 반영, 버전·패키지 출시, 배포 | [GitHub와 릴리스](references/release.md) |
 | 외부 AI, MCP 도구, 서비스 간 API 연동 | [외부 AI와 서비스 연동](references/integrations.md) |
-| 기술 글, 개발자 문서, 포트폴리오, 교육용 예제 | [기술 글과 문서화](references/writing.md) |
-| DOCX·XLSX·PPTX 편집과 호환성, PDF 내보내기 | [오피스 문서](references/documents.md) |
-| 맵·공간 에디터, 2D·3D 렌더링과 검증 | [공간 에디터](references/spatial-editors.md) |
-| 플레이리스트 분석, 순서 조정, 곡 교체 | [플레이리스트](references/playlists.md) |
-| 스킬 조사, 보강, 호환성 확인 | [스킬 유지보수](references/skill-maintenance.md) |
+| 개발자 문서, API 예제, 릴리스 가이드 | [제품·개발자 문서](references/writing.md) |
