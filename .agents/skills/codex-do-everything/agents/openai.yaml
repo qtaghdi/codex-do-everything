@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Do Everything"
+  short_description: "프로젝트의 구현, 검증, 리뷰와 배포를 잇는 개인 작업 지침"
+  default_prompt: "$codex-do-everything 이번 변경을 구현하고 실제 사용 흐름을 검증한 뒤 현재 상태를 알려줘."

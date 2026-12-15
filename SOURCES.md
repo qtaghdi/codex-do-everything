@@ -1,0 +1,16 @@
+# 출처
+
+| 출처 | 반영한 내용 |
+| --- | --- |
+| [Oddmash AI 카탈로그](https://github.com/Oddmash/oddmash-ai/tree/482d3bdcc23623b247fdb5960e5a3a2efdc0dc07/catalog) | 제품 기획, 디자인과 접근성, 모션, 다국어, 문서, Git과 리뷰, 릴리스, QA, 운영, 검색 유입에 관한 절차를 요약했다. 이전 `oddmash-skills` 저장소는 통합 전 이력을 확인하는 데 사용했다. |
+| [Oddmash UI 개발 스킬](https://github.com/Oddmash/oddmash-ui/tree/31155ae1842ff354baa8f8376b0c5c71c650241e/.agents/skills) · [Juliya](https://github.com/Oddmash/juliya/tree/405f05bf8f2fc4cadad98c582a7c17445d5a575a) | 배포 패키지의 소비자 입장 검증, 공용 컴포넌트의 호환성과 다국어 줄바꿈 검증에 반영했다. |
+| [my-agents-skills](https://github.com/qtaghdi/my-agents-skills/tree/e005fa6b34dbb1e9fad4e9f15f354c21d49c062e) | 개인 프로젝트의 저장소 파악 방식, 작업 범위와 커밋 규칙, 검증 근거에 맞춘 결과 보고를 반영했다. |
+| [여백](https://github.com/qtaghdi/yeobaek/tree/9dcb9487332514aef498de760939e5093e304489/.agents/skills) · [포트폴리오](https://github.com/qtaghdi/portfolio/tree/f3710b0d24ec6d387df58828a44d615d7e42355a) | 기술 주장 검증, 재현 방법과 시각 자료 선택, 공개 가능한 프로젝트 경험을 작성하는 기준을 반영했다. |
+| [Next Role](https://github.com/qtaghdi/next-role/tree/381c19cd0bf094e2a7d59c3d0f202d2aa2161fe8/.agents/skills) | 운영 환경, 이관과 인증, 합성 데이터 검증, 배포 후 점검을 반영했다. |
+| [Foloom](https://github.com/qtaghdi/foloom/tree/977728de7c7feaccf16f56c80035d3e5c9857fff/.agents/skills) | 문서 편집 대상과 리비전, OOXML 보존 및 다시 열기 검증을 반영했다. |
+| [Playlist Organizer](https://github.com/qtaghdi/playlist-organizer-skill/tree/344c365ab5647a0580c3189159ecee1bd6b6446e/skills/playlist-organizer) | 청취 데이터 범위, 곡 교체, 재생 순서, 변경 후 확인 방식을 반영했다. |
+| 로컬 `html-plan-viewer`, `frontend-app-builder`, `document-workspace`, `document-xlsx`, Vercel React·UI 지침 | 브라우저용 계획, 디자인 비교와 렌더링 검증, 문서 편집 배치, 컴포넌트 합성과 상태 소유권 판단에 반영했다. |
+
+프로젝트별 규칙과 원본 스킬은 각 원본에서 유지한다. 새 버전에서 가져올 내용은 현재 사용 방식과 검증 결과를 대조한 뒤 해당 참조에 반영한다.
+
+재사용한 Oddmash 카탈로그와 Playlist Organizer 지침의 MIT 고지는 [Oddmash](licenses/oddmash-catalog.txt) 및 [Playlist Organizer](licenses/playlist-organizer.txt)를 참고한다.
