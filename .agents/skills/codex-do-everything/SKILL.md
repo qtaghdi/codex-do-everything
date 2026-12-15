@@ -19,6 +19,8 @@ description: 웹 서비스와 개발자 제품의 기획·시장 조사·브랜�
 | 신규 서비스 전체 개발, 이어서 진행, 출시 가부 판단 | [서비스 개발과 출시](references/service-delivery.md) |
 | 문제·시장·경쟁·MVP와 성공 기준 | [기획과 계획](references/planning.md) |
 | 브랜드·랜딩·온보딩·앱 사용자 경험 | [제품 디자인](references/product-design.md) |
+| 디자인을 같이 보며 수정, 글꼴·색·브랜드 인상 피드백 | [첫 화면부터 검토](references/product-design.md#첫-화면부터-검토하기) |
+| 랜딩에서 제품의 차별점이 잘 보이지 않거나 데모 흐름이 끊김 | [랜딩 전체를 읽고 조작하기](references/product-design.md#랜딩-전체를-읽고-조작하기) |
 | 로고·심볼·워드마크·파비콘·앱 아이콘 제작 및 검수 | [로고 제작과 적용](references/logo-design.md) |
 | 웹 제품 레퍼런스 비교, 패턴 선택, 디자인 재검토 | [웹 제품 레퍼런스 조사](references/design-research.md) |
 | 기술 선택·API·데이터·서비스 구조·보안 경계 | [서비스 아키텍처](references/architecture.md) |
