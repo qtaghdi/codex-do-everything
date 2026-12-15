@@ -41,3 +41,7 @@ test ! -e "$skill_link" && test ! -L "$skill_link" &&
 제품별 세부 규칙은 작업 대상 저장소의 `AGENTS.md`와 전용 스킬을 따릅니다. 실제 작업에 쓰는 계정, 권한, 커넥터는 각 환경에서 확인합니다.
 
 [스킬 진입점](.agents/skills/codex-do-everything/SKILL.md) · [출처와 반영 내용](SOURCES.md) · [검증 사례](evals/scenarios.md)
+
+## 이 저장소의 변경 검토
+
+변경은 작업 브랜치의 PR에서 검토합니다. 변경사항과 검증 결과를 확인한 뒤 저장소 소유자가 `main`에 머지합니다. [열린 PR](https://github.com/qtaghdi/codex-do-everything/pulls)
