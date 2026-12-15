@@ -1,6 +1,6 @@
 ---
 name: codex-do-everything
-description: 웹 서비스와 개발자 제품의 기획·시장 조사·UX·아키텍처·구현·QA·배포·기술 SEO·출시 마케팅·운영 업무에 사용한다. 새 서비스의 전 과정, 기존 서비스의 다음 단계, 또는 요청받은 업무 범위만 실행한다.
+description: 웹 서비스와 개발자 제품의 기획·시장 조사·브랜드와 로고·UX·아키텍처·구현·QA·배포·기술 SEO·출시 마케팅·운영 업무에 사용한다. 새 서비스의 전 과정, 기존 서비스의 다음 단계, 또는 요청받은 업무 범위만 실행한다.
 ---
 
 # Codex Do Everything
@@ -19,6 +19,8 @@ description: 웹 서비스와 개발자 제품의 기획·시장 조사·UX·아
 | 신규 서비스 전체 개발, 이어서 진행, 출시 가부 판단 | [서비스 개발과 출시](references/service-delivery.md) |
 | 문제·시장·경쟁·MVP와 성공 기준 | [기획과 계획](references/planning.md) |
 | 브랜드·랜딩·온보딩·앱 사용자 경험 | [제품 디자인](references/product-design.md) |
+| 로고·심볼·워드마크·파비콘·앱 아이콘 제작 및 검수 | [로고 제작과 적용](references/logo-design.md) |
+| 웹 제품 레퍼런스 비교, 패턴 선택, 디자인 재검토 | [웹 제품 레퍼런스 조사](references/design-research.md) |
 | 기술 선택·API·데이터·서비스 구조·보안 경계 | [서비스 아키텍처](references/architecture.md) |
 | 검색 의도·공개 경로·메타데이터·색인과 성능 | [기술 SEO](references/technical-seo.md) |
 | 포지셔닝·가격·출시 마케팅·성장 | [출시 마케팅](references/launch-marketing.md) |
